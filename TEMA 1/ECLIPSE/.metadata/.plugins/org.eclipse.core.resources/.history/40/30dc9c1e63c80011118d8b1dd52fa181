@@ -1,0 +1,15 @@
+package es.studium.EjerciciosPracticas;
+
+public class EjerciciosDePracticas7 {
+
+	public static void main(String[] args) {
+		int altura = 78;
+		int base = 9;
+		
+		int area = base * altura;
+		int perimetro = 2 * (base + altura);
+		
+		System.out.println("El área del rectángulo es: " + area);
+		System.out.println("El perímetro del rectángulo es: " + perimetro);
+	}
+}

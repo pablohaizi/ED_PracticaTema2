@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry excluding="es/studium/EjerciciosPracticas/es/estudium/ejercicios/" kind="src" path="Ejercicios de práctica/src"/>
+	<classpathentry kind="src" path="Ejercicios de práctica/src/es/studium/EjerciciosPracticas/es/estudium/ejercicios"/>
+	<classpathentry kind="src" path="ProgramaciónOrientadaObjeto/src"/>
+	<classpathentry kind="lib" path="eclipse/configuration/org.eclipse.osgi/206/data/1540213823/content.jar"/>
+	<classpathentry kind="lib" path="eclipse/configuration/org.eclipse.osgi/214/data/listener_1925729951/artifacts.jar"/>
+	<classpathentry kind="lib" path="eclipse/configuration/org.eclipse.osgi/214/data/listener_1925729951/content.jar"/>
+	<classpathentry kind="lib" path="eclipse/plugins/org.eclipse.equinox.launcher_1.8.0.v20260804-1928.jar"/>
+	<classpathentry kind="output" path="Ejercicios de práctica/bin"/>
+</classpath>

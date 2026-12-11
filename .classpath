@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="src" path="TEMA 1/ECLIPSE/Ejercicios de práctica/src"/>
+	<classpathentry kind="src" path="TEMA 1/ECLIPSE/ProgramaciónOrientadaObjeto/src"/>
+	<classpathentry kind="src" path="TEMA 1/PracticaTema1/src"/>
+	<classpathentry kind="src" path="TEMA 1/src"/>
+	<classpathentry kind="src" path="TEMA 2/src"/>
+	<classpathentry kind="lib" path="TEMA 1/ECLIPSE/eclipse/configuration/org.eclipse.osgi/734/data/1540213823/content.jar"/>
+	<classpathentry kind="lib" path="TEMA 1/ECLIPSE/eclipse/configuration/org.eclipse.osgi/742/data/listener_1925729951/artifacts.jar"/>
+	<classpathentry kind="lib" path="TEMA 1/ECLIPSE/eclipse/configuration/org.eclipse.osgi/742/data/listener_1925729951/content.jar"/>
+	<classpathentry kind="lib" path="TEMA 1/ECLIPSE/eclipse/plugins/org.eclipse.equinox.launcher_1.8.0.v20260804-1928.jar"/>
+	<classpathentry kind="output" path="TEMA 1/ECLIPSE/Ejercicios de práctica/bin"/>
+</classpath>

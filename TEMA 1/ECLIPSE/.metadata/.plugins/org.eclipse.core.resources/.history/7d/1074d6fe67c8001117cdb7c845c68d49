@@ -1,0 +1,18 @@
+package es.studium.ProgramacionOrientadaObjeto;
+
+public class empleado
+{
+	String nombre;
+	double sueldo;
+	int edad;
+	
+	
+	public empleado(String nombre, double sueldo, int edad)		// "Source" --> "Generate Constructor using Fields..."
+	{
+		super();
+		this.nombre = nombre;
+		this.sueldo = sueldo;
+		this.edad = edad;
+	}
+	
+}

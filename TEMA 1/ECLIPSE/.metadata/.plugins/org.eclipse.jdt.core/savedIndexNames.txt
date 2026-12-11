@@ -1,0 +1,6 @@
+INDEX VERSION 1.134+C:\Users\DAM\Desktop\1 DAM\ENTORNO DE DESARROLLO\ECLIPSE\.metadata\.plugins\org.eclipse.jdt.core
+3379476617.index
+3025952756.index
+3163087879.index
+2565015836.index
+1865797976.index

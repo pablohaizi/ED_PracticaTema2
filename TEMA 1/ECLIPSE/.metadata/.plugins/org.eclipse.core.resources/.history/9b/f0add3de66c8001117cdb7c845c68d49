@@ -1,0 +1,8 @@
+package es.studium.ProgramacionOrientadaObjeto;
+
+public class ProgramacionOrientadaObjeto
+{
+	string nombre;
+	double sueldo;
+	int edad; 
+}

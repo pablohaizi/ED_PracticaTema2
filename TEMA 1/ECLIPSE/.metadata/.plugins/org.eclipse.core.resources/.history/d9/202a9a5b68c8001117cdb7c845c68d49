@@ -1,0 +1,26 @@
+package es.studium.ProgramacionOrientadaObjeto;
+
+public class principal
+{
+	String nombre;
+	double sueldo;
+	int edad;
+	
+	
+	public principal(String nombre, double sueldo, int edad)		// "Source" --> "Generate Constructor using Fields..."
+	{
+		super();
+		this.nombre = nombre;
+		this.sueldo = sueldo;
+		this.edad = edad;
+	}
+
+	
+public void mostrarDatos() {
+	System.out.println("Nombre del empleado: " + nombre);
+	System.out.println("Suledo del empleado: " + sueldo);
+	System.out.println("Edad del empleado: " + edad);
+}
+
+
+}
