@@ -1,44 +1,43 @@
 package es.studium.PracticaTema2;
 
 public class Cliente {
-	String dniCliente;
-	String nombreCliente;
-	String direccionCliente;
+	private String dniCliente;
+	private String nombreCliente;
+	private String direccionCliente;
+
+	public Cliente() {
+		this.dniCliente = "";
+		this.nombreCliente = "";
+		this.direccionCliente = "";
+	}
 
 	public Cliente(String dniCliente, String nombreCliente, String direccionCliente) {
-		super();
 		this.dniCliente = dniCliente;
 		this.nombreCliente = nombreCliente;
 		this.direccionCliente = direccionCliente;
 	}
 
-	public String getDniCliente() {
+	public String getDni() {
 		return dniCliente;
 	}
 
-	public void setDniCliente(String dniCliente) {
+	public void setDni(String dniCliente) {
 		this.dniCliente = dniCliente;
 	}
 
-	public String getNombreCliente() {
+	public String getNombre() {
 		return nombreCliente;
 	}
 
-	public void setNombreCliente(String nombreCliente) {
+	public void setNombre(String nombreCliente) {
 		this.nombreCliente = nombreCliente;
 	}
 
-	public String getDireccionCliente() {
+	public String getDireccion() {
 		return direccionCliente;
 	}
 
-	public void setDireccionCliente(String direccionCliente) {
+	public void setDireccion(String direccionCliente) {
 		this.direccionCliente = direccionCliente;
-	}
-
-	public void mostrarDatosCliente() {
-		System.out.println("DNI del cliente: " + dniCliente);
-		System.out.println("Nombre del cliente: " + nombreCliente);
-		System.out.println("Dirección del cliente: " + direccionCliente);
 	}
 }
